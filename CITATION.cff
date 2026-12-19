@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "The last midrange crossing of a tree. A proof of the conjecture of Barturén, Oliveira and Trevisan"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-19"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/barturen-oliveira-trevisan-2026-conjecture-7-3?version=1"
+license: "CC-BY-4.0"
