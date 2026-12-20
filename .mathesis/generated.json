@@ -14,15 +14,15 @@
   "generator_version": "0.1.0",
   "sha256": {
     "CHANGELOG.md": "579aecc8ebded1186e4af9129bbcbdd330f8c4a2efd860ada5c1869ff37c919a",
-    "CITATION.cff": "7cade7b287aa10c1e5052e97eab320a8fc7f99e3c54ae3c11882f46392a07062",
+    "CITATION.cff": "e68ddc1eb0620d651df6e49a89f628cdd75b7705e515f573fc36f53404896d1c",
     "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "3a08c7f4a0649746e8d80baaa67d3eedca28ffc800be8a2d638d480210385532",
+    "README.md": "534f9389a794911dd7f124e80b4a46096fc5e823d4927e04d96381c731e80bed",
     "formalization/nodes.json": "3534e74dc9a210b739f2dee9b360a65a849ddc7db55d115c5aa9c0f4acdbb6b2",
     "manuscript/note.tex": "fb7141b527456204e19dec86cba37d89be3d8d9cca76654032032140213d8034",
-    "paper.json": "d70ec730e72cc95775ee5338d269e522ecfb98a01131e52cdff9efe137ebfb61",
+    "paper.json": "f98ff2b19bafeff0b0a8f3eef419c123e19a029328aaf7686cc3a915ccd453e3",
     "paper.pdf": "173ca957e73dccc52cd279208945c81d756c5b74e44d3ed4bb98990379255adb",
     "source.archive": "7afa43af7e67847a675d2bda22bda6f649287fd2fc5f793858bfde6358fc38dc"
   },
-  "snapshot_identity": "de3de7eeeb56255139c1dd62a2b2ec87e252fbf31c3ecc002d19abcaf4d1335c"
+  "snapshot_identity": "ccf0b46a5e982e986bfd747f12791790b07b4b66c9474166a9c9121880121ee2"
 }
